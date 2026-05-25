@@ -1,0 +1,16 @@
+cliente_id,nombre,ciudad,estado,tipo_negocio,equipo_principal,ultimo_pedido_dias,frecuencia_compra_dias,ticket_promedio_mxn,productos_frecuentes,riesgo_churn
+CLI-001,Imprenta Torres,Monterrey,Nuevo León,Imprenta comercial,Epson SC-P9000,12,30,4500,Satin 200g / Tinta Epson HDX,Bajo
+CLI-002,Studio Foto Reyes,CDMX,Ciudad de México,Estudio fotográfico,HP DesignJet Z9+,8,21,3200,Baryta 315g / Fine Art Cotton 300g,Bajo
+CLI-003,Arq. Bermúdez y Asociados,Guadalajara,Jalisco,Despacho arquitectura,Canon TX-3100,45,30,1800,Bond 90g / CAD Premium 90g,Medio
+CLI-004,Mapas y Geodesia SA,CDMX,Ciudad de México,GIS y cartografía,Canon TX-3100,3,15,6200,Bond 90g / Satinado 150g,Bajo
+CLI-005,Galería Arte Moderno,CDMX,Ciudad de México,Galería de arte,Epson SC-P9000,60,45,5800,Fine Art Cotton 300g / Baryta 315g,Alto
+CLI-006,Imprenta Rodríguez,Monterrey,Nuevo León,Imprenta comercial,HP DesignJet Z9+,62,45,7200,Satin 200g / Bond 75g / Tinta limpieza CL-100,Alto
+CLI-007,Publimagen Toluca,Toluca,Estado de México,Publicidad y señalética,Canon TX-3100,5,21,2900,Satinado 150g / Bond 90g,Bajo
+CLI-008,Foto Arte Garza,Monterrey,Nuevo León,Estudio fotográfico,Epson SC-P9000,18,30,3800,Fotográfico Premium 270g / Baryta 315g,Bajo
+CLI-009,Diseño Arquitectónico Ríos,Guadalajara,Jalisco,Despacho arquitectura,HP DesignJet Z9+,9,30,2100,Bond 75g / CAD Premium 90g,Bajo
+CLI-010,Studio Diseño Norte,Monterrey,Nuevo León,Diseño gráfico,Epson SC-P9000,22,30,4100,Satin 200g / Fotográfico 270g,Bajo
+CLI-011,Reproductora Técnica MTY,Monterrey,Nuevo León,Reprografía,Canon TX-3100,90,30,3400,Bond 75g / Bond 90g,Alto
+CLI-012,Arte y Color Puebla,Puebla,Puebla,Imprenta y diseño,HP DesignJet Z9+,15,21,2600,Satin 150g / Satin 200g,Bajo
+CLI-013,Constructora Vega,CDMX,Ciudad de México,Constructora,Canon TX-3100,55,60,1200,Bond 75g,Alto
+CLI-014,Fotografía Profesional Luna,Guadalajara,Jalisco,Estudio fotográfico,Epson SC-P9000,7,14,5100,Baryta 315g / Fine Art Cotton 300g,Bajo
+CLI-015,Impresiones Rápidas Express,Toluca,Estado de México,Copistería,Canon TX-3100,2,7,800,Bond 75g,Bajo

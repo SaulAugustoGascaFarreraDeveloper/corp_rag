@@ -1,0 +1,31 @@
+chromadb>=0.5.0
+
+sentence-transformers>=3.0.0
+# sentence-transformers: convierte texto en vectores numéricos.
+
+#torch>=2.0.0
+# PyTorch: backend para sentence-transformers.
+# En CPU funciona bien para nuestro corpus pequeño (~42 chunks).
+# Con GPU NVIDIA la vectorización es 10-20x más rápida.
+ 
+# ── LLM API (Fase 3) ─────────────────────────────────────────
+#anthropic>=0.30.0
+# SDK oficial de Anthropic para llamar a Claude API.
+# Usado en la Fase 3 (assistant.py) para generar respuestas.
+ 
+# ── API WEB (Fase 4) ─────────────────────────────────────────
+#fastapi>=0.111.0
+# Framework para construir la API REST del asistente.
+ 
+#uvicorn>=0.30.0
+# Servidor ASGI para correr FastAPI.
+# Uso: uvicorn src.api:app --reload
+ 
+# ── UTILIDADES ────────────────────────────────────────────────
+#python-dotenv>=1.0.0
+# Carga variables de entorno desde .env
+# Necesario para ANTHROPIC_API_KEY sin hardcodearla en el código
+ 
+#tqdm>=4.66.0
+# Barras de progreso en consola.
+# Útil para monitorear procesos de ingestión largos.

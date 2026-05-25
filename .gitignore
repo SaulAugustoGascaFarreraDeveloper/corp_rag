@@ -1,0 +1,60 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environments ───────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+conda-env/
+
+# ── Environment variables (API keys) ──────────────────────────
+.env
+*.env
+.env.local
+
+# ── ChromaDB (vector database) ────────────────────────────────
+# Large binary files — rebuild with: python src/embed.py
+embeddings/
+
+# ── ML model cache ────────────────────────────────────────────
+# Downloaded automatically on first run (~117MB)
+.cache/
+models/
+*.bin
+*.safetensors
+*.onnx
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.suo
+*.user
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Fine-tuning outputs (large) ───────────────────────────────
+# LoRA adapters and checkpoints — do not commit
+checkpoints/
+lora_adapters/
+runs/
+wandb/
+mlruns/
